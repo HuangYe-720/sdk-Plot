@@ -46,3 +46,5 @@ cmake --build build --config Release
 ```powershell
 & "$env:QT_SDK_DIR\bin\windeployqt.exe" --release .\build\Release\QtProject.exe
 ```
+# sdk-Plot
+基于qcustomplot的多功能图表类
