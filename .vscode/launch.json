@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "QtProject (Debug)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\build\\Debug\\QtProject.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
+      "environment": [
+        {
+          "name": "PATH",
+          "value": "${env:QT_SDK_DIR}\\bin;${env:PATH}"
+        }
+      ],
+      "preLaunchTask": "CMake: build Debug"
+    },
+    {
+      "name": "QtProject (Release)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\build\\Release\\QtProject.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
+      "environment": [
+        {
+          "name": "PATH",
+          "value": "${env:QT_SDK_DIR}\\bin;${env:PATH}"
+        }
+      ],
+      "preLaunchTask": "CMake: build Release"
+    }
+  ]
+}

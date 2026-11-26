@@ -1,0 +1,6 @@
+build/
+CMakeUserPresets.json
+.vs/
+*.user
+.md
+./*.md
